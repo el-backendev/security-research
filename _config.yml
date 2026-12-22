@@ -4,6 +4,6 @@ description: "A personal library of research notes and articles on defensive sec
 url: "https://el-backendev.github.io"
 baseurl: "/security-research"
 
-theme: minima
+theme: hacker
 
 markdown: kramdown
