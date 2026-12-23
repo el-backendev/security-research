@@ -4,6 +4,9 @@ description: "A personal library of research notes and articles on defensive sec
 url: "https://el-backendev.github.io"
 baseurl: "/security-research"
 
-remote_theme: "jekyll/minima@1e8a445"
+remote_theme: pages-themes/leap-day@v0.2.0
+
+plugins:
+  - jekyll-remote-theme
 
 markdown: kramdown
