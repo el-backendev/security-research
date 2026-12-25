@@ -1,0 +1,7 @@
+title: "Security Research"
+description: "A personal library of research notes and articles on defensive security, privacy, and related topics."
+url: "https://el-backendev.github.io"
+baseurl: "/security-research"
+markdown: kramdown
+permalink: /articles/:year/:month/:day/:title/
+exclude: [README.md, vendor]
